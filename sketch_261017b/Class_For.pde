@@ -28,6 +28,11 @@ class Flower {
         fill(255);
         println("White assigned");
         break;
+        
+      case "Red":
+        fill(255,0,0);
+        println("Red assigned");
+        break;
     
       case "Blue":
         fill(0, 0, 255);
@@ -40,7 +45,7 @@ class Flower {
         break;
     
       case "Brown":
-        fill(30, 2, 4);
+        fill(167, 0, 0);
         println("Brown assigned");
         break;
     
@@ -52,6 +57,11 @@ class Flower {
       case "Yellow":
         fill(255, 255, 0);
         println("Yellow assigned");
+        break;
+        
+      case "Black":
+        fill(0);
+        println("Black assigned");
         break;
     
       case "Orange":
